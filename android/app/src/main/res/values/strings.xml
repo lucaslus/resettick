@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ResetTick</string>
+    <string name="widget_compact_label">ResetTick 倒计时</string>
+    <string name="widget_compact_desc">显示最近即将刷新的订阅账号倒计时</string>
+    <string name="widget_list_label">ResetTick 列表</string>
+    <string name="widget_list_desc">显示前 3 个即将刷新的订阅账号倒计时</string>
+</resources>
